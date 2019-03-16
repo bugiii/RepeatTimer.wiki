@@ -23,11 +23,8 @@ Operating time
 
 Repeating mode
 * one time
-* restart on end of timer
+* restart on end of timer (spare time yes/no)
 * every hour on the hour
-
-Spare time
-* yes / no
 
 Timer states
 * Running
