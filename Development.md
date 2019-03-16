@@ -21,10 +21,13 @@ Operating time
 * Duration
 * End time
 
-Repeating criteria
+Repeating mode
 * one time
 * restart on end of timer
 * every hour on the hour
+
+Spare time
+* yes / no
 
 Timer states
 * Running
