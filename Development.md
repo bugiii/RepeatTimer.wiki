@@ -24,7 +24,15 @@ Operating time
 Repeating mode
 * one time
 * restart on end of timer (spare time yes/no)
-* every hour on the hour
+* every hour on the hour (only 60 <= max time)
+
+Display mode
+* max time < one hour
+  * only shrink in CCW
+* one hour <= max time
+  * one time, restart: CCW
+  * on the hour: CW
+    * big scale similar to clock (option?)
 
 Timer states
 * Running
